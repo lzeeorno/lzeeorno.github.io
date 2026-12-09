@@ -1,0 +1,23 @@
+{% assign experience = site.data.research_experience %}
+{% assign experience_labels = experience[language] %}
+<section class="research-experience" aria-labelledby="research-experience-title">
+  <h3 id="research-experience-title" class="experience-heading">{{ experience_labels.title }}</h3>
+  <p class="experience-organization">{{ experience_labels.organization }}</p>
+  <ul class="experience-list">
+    {% for project in experience.projects %}
+      {% assign project_copy = project[language] %}
+      <li class="experience-row">
+        <span class="experience-period">{{ project_copy.period }}</span>
+        <div class="experience-detail">
+          <h4 class="experience-title">{{ project_copy.title }}</h4>
+          <p>{{ project_copy.contribution }}</p>
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="academic-service" aria-labelledby="academic-service-title">
+  <h3 id="academic-service-title" class="experience-heading">{{ experience_labels.service_title }}</h3>
+  <p><strong>{{ experience_labels.service_role }}</strong> · {{ experience.venues | join: ", " }}</p>
+</section>

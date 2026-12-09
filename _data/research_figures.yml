@@ -1,0 +1,53 @@
+en:
+  heading: Research highlights
+  paper: Paper
+  figure: View full figure
+
+zh:
+  heading: 论文图解
+  paper: 论文
+  figure: 查看原图
+
+figures:
+  - name: TopoMamba
+    venue: ACM Multimedia 2026
+    image: /images/research/paper-topomamba.webp
+    width: 1801
+    height: 680
+    doi: https://doi.org/10.1145/3767308.3835246
+    en:
+      alt: TopoMamba-3D segmentation architecture with complementary scan branches and gated fusion.
+      summary: Topology-aware scans and gated fusion for heterogeneous medical image segmentation.
+      source: Figure 2
+    zh:
+      alt: TopoMamba-3D 医学图像分割架构，包含两种互补扫描分支与门控融合。
+      summary: 利用拓扑感知扫描和门控融合对异构医学图像进行分割。
+      source: 论文图 2
+  - name: HBFormer
+    venue: IEEE BIBM 2025
+    image: /images/research/paper-hbformer.webp
+    width: 1351
+    height: 985
+    doi: https://doi.org/10.1109/BIBM66473.2025.11357226
+    en:
+      alt: HBFormer hierarchical encoder and multiscale feature fusion decoder.
+      summary: Hierarchical attention and multiscale feature fusion for microtumor and small-organ segmentation.
+      source: Figure 1
+    zh:
+      alt: HBFormer 的分层编码器和多尺度特征融合解码器。
+      summary: 通过分层注意力和多尺度特征融合，分割微小肿瘤和小型器官。
+      source: 论文图 1
+  - name: SMAFormer
+    venue: IEEE BIBM 2024
+    image: /images/research/paper-smaformer.webp
+    width: 1801
+    height: 844
+    doi: https://doi.org/10.1109/BIBM62325.2024.10822736
+    en:
+      alt: SMAFormer U-shaped architecture with combined pixel, channel, and spatial attention.
+      summary: A U-shaped architecture that combines pixel, channel, and spatial attention for segmentation.
+      source: Figure 1
+    zh:
+      alt: SMAFormer 的 U 形架构，以及像素、通道和空间注意力模块。
+      summary: 在 U 形架构中结合像素、通道与空间注意力，完成医学图像分割。
+      source: 论文图 1

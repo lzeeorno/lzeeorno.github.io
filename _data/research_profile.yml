@@ -79,6 +79,13 @@ zh:
   portfolio: 作品归档
 
 papers:
+  - year: 2027
+    title: "MedUAD: Task-aware unsupervised continual learning for multimodal medical anomaly detection"
+    zh: "MedUAD：面向多模态医学异常检测的任务感知无监督持续学习"
+    venue: Pattern Recognition (online 2026)
+    venue_zh: Pattern Recognition（2026 年在线发表）
+    role: coauthor
+    doi: https://doi.org/10.1016/j.patcog.2026.114806
   - year: 2026
     title: "TopoMamba: Topology-Aware Scanning and Fusion for Segmenting Heterogeneous Medical Visual Media"
     zh: "TopoMamba：面向异构医学视觉数据分割的拓扑感知扫描与融合"
@@ -93,6 +100,13 @@ papers:
     role: coauthor
     doi: https://doi.org/10.1109/TPAMI.2026.3753279
   - year: 2026
+    title: "ScribbleDose: Scribble-Guided Dose Prediction in Radiotherapy"
+    zh: "ScribbleDose：基于涂鸦标注的放疗剂量预测"
+    venue: MICCAI
+    role: coauthor
+    doi: https://doi.org/10.1007/978-3-032-38260-3_47
+    code: https://github.com/iCherishxixixi/ScribbleDose
+  - year: 2026
     title: Adaptive Morph-Patch Transformer for Aortic Vessel Segmentation
     zh: 用于主动脉血管分割的自适应形态图块 Transformer
     venue: AAAI
@@ -106,6 +120,19 @@ papers:
     doi: https://doi.org/10.1109/BIBM66473.2025.11357226
     code: https://github.com/lzeeorno/HBFormer-AFFSegNet
   - year: 2025
+    title: "HAFT: Hierarchical Attentional Fusion Transformer for Adaptive Feature Fusion in Medical Image Segmentation"
+    zh: "HAFT：用于医学图像分割自适应特征融合的分层注意力融合 Transformer"
+    venue: IEEE BIBM
+    role: coauthor
+    doi: https://doi.org/10.1109/BIBM66473.2025.11356858
+    code: https://github.com/QuincyQAQ/HAFT
+  - year: 2025
+    title: "DGLL: A Hybrid Global-Local Feature Learning Network for Precise Tooth Landmark Detection"
+    zh: "DGLL：用于牙齿关键点精确检测的全局与局部混合特征学习网络"
+    venue: IEEE BIBM
+    role: coauthor
+    doi: https://doi.org/10.1109/BIBM66473.2025.11356721
+  - year: 2025
     title: "MPCM-RRG: Multi-modal Prompt Collaboration Mechanism for Radiology Report Generation"
     zh: "MPCM-RRG：用于放射学报告生成的多模态提示协作机制"
     venue: Journal of Biomedical Informatics
@@ -117,6 +144,13 @@ papers:
     venue: IEEE ICASSP
     role: coauthor
     doi: https://doi.org/10.1109/ICASSP49660.2025.10890436
+  - year: 2025
+    title: Underwater Image Restoration via Polymorphic Large Kernel CNNs
+    zh: 基于多形态大核卷积神经网络的水下图像复原
+    venue: IEEE ICASSP
+    role: coauthor
+    doi: https://doi.org/10.1109/ICASSP49660.2025.10890803
+    code: https://github.com/CXH-Research/UIR-PolyKernel
   - year: 2024
     title: "SMAFormer: Synergistic Multi-Attention Transformer for Medical Image Segmentation"
     zh: "SMAFormer：面向医学图像分割的协同多注意力 Transformer"

@@ -1,0 +1,23 @@
+{% assign gallery = site.data.research_figures %}
+{% assign gallery_labels = gallery[language] %}
+<section class="paper-highlights" aria-labelledby="research-figures-title">
+  <h3 id="research-figures-title" class="experience-heading">{{ gallery_labels.heading }}</h3>
+  <ul class="paper-highlight-list">
+    {% for figure in gallery.figures %}
+      {% assign figure_copy = figure[language] %}
+      <li>
+        <figure class="paper-highlight">
+          <a class="paper-highlight-image" href="{{ figure.image | relative_url }}" aria-label="{{ gallery_labels.figure | escape }} · {{ figure.name | escape }}">
+            <img src="{{ figure.image | relative_url }}" width="{{ figure.width }}" height="{{ figure.height }}" loading="lazy" decoding="async" alt="{{ figure_copy.alt | escape }}">
+          </a>
+          <figcaption>
+            <h4>{{ figure.name }}</h4>
+            <p class="paper-highlight-meta">{{ figure.venue }} · {{ figure_copy.source }}</p>
+            <p>{{ figure_copy.summary }}</p>
+            <a class="paper-highlight-paper" href="{{ figure.doi }}" aria-label="{{ gallery_labels.paper | escape }} · {{ figure.name | escape }}">{{ gallery_labels.paper }}</a>
+          </figcaption>
+        </figure>
+      </li>
+    {% endfor %}
+  </ul>
+</section>

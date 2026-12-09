@@ -97,6 +97,8 @@
             </figure>
           </div>
         </div>
+        {% include research-figures.html %}
+        {% include research-experience.html %}
       </section>
     {% endunless %}
 
@@ -126,7 +128,7 @@
               {% else %}
                 <h{% if page.papers_only %}2{% else %}3{% endif %} class="publication-title">{{ paper.title }}</h{% if page.papers_only %}2{% else %}3{% endif %}>
               {% endif %}
-              <p class="publication-meta">{{ paper.venue }} <span aria-hidden="true">·</span> {% if paper.role == 'first' %}{{ labels.first_author }}{% else %}{{ labels.coauthor }}{% endif %}</p>
+              <p class="publication-meta">{% if language == 'zh' and paper.venue_zh %}{{ paper.venue_zh }}{% else %}{{ paper.venue }}{% endif %} <span aria-hidden="true">·</span> {% if paper.role == 'first' %}{{ labels.first_author }}{% else %}{{ labels.coauthor }}{% endif %}</p>
             </div>
             <div class="publication-links">
               <a href="{{ paper.doi }}" aria-label="DOI · {{ paper.title | escape }}">DOI</a>

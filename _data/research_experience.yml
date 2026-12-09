@@ -1,0 +1,55 @@
+en:
+  title: Research project experience
+  organization: Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences
+  service_title: Academic service
+  service_role: Peer reviewer
+
+zh:
+  title: 科研项目经历
+  organization: 中国科学院深圳先进技术研究院
+  service_title: 学术服务
+  service_role: 同行评审
+
+venues: [BIBM, ICASSP, MICCAI, ICME, AAAI, CVPR]
+
+projects:
+  - en:
+      title: Radiation-free navigation for robotic needle placement
+      period: Jan 2025 – present
+      contribution: Contribute to image registration and navigation algorithm development for robot-assisted needle placement.
+    zh:
+      title: 无辐射导航穿刺机器人
+      period: 2025 年 1 月至今
+      contribution: 参与面向机器人辅助穿刺的图像配准与导航算法研发。
+  - en:
+      title: Multi-agent robotic systems for liver tumor ablation
+      period: Jan 2025 – present
+      contribution: Contribute to a Guangdong Key-Area R&D Program project on robotic coordination for liver tumor puncture and ablation, with work on needle trajectory planning.
+    zh:
+      title: 面向肝肿瘤穿刺消融的多智能体协同手术机器人
+      period: 2025 年 1 月至今
+      contribution: 参与广东省重点领域研发计划的肝肿瘤穿刺消融机器人项目，开展穿刺路径规划相关研究。
+  - en:
+      title: Mobile surgical robot for real-time cerebrovascular intervention
+      period: Jan 2024 – present
+      contribution: Contribute to algorithm development and software implementation for a mobile robotic system for real-time cerebrovascular intervention.
+    zh:
+      title: 面向实时脑血管介入的移动手术机器人
+      period: 2024 年 1 月至今
+      contribution: 参与移动手术机器人系统的算法开发与软件实现。
+  - en:
+      title: Interventional surgical robots and hybrid intelligent systems
+      period: Jan 2023 – Jan 2024
+      contribution: Implemented image registration algorithms and contributed to 3D modeling for interventional robotic systems.
+    zh:
+      title: 介入手术机器人及混合智能系统
+      period: 2023 年 1 月至 2024 年 1 月
+      contribution: 参与介入手术机器人系统的三维建模与图像配准算法实现。
+  - en:
+      title: Iodine-125 interventional radiotherapy and magnetic hyperthermia platform
+      period: Jan 2023 – Jan 2024
+      contribution: Contributed to designing and developing automatic segmentation software for tumors, the liver, and other organs.
+    zh:
+      title: 碘-125 粒子介入放疗及磁热疗平台
+      period: 2023 年 1 月至 2024 年 1 月
+      contribution: 参与肿瘤、肝脏及其他器官自动分割软件的设计与开发。
