@@ -11,18 +11,18 @@ zh:
 figures:
   - name: TopoMamba
     venue: ACM Multimedia 2026
-    image: /images/research/paper-topomamba.webp
-    width: 1801
-    height: 680
+    image: /images/research/paper-topomamba-figure1.webp
+    width: 1785
+    height: 1106
     doi: https://doi.org/10.1145/3767308.3835246
     en:
-      alt: TopoMamba-3D segmentation architecture with complementary scan branches and gated fusion.
-      summary: Topology-aware scans and gated fusion for heterogeneous medical image segmentation.
-      source: Figure 2
+      alt: TopoMamba motivation and overview, showing scan challenges in 3D CT, endoscopy, and dermoscopy and how Cross-Scan and TopoA-Scan are fused.
+      summary: TopoMamba uses a Hilbert–Schmidt Independence Criterion (HSIC) gate to fuse Cross-Scan and topology-aware scans for heterogeneous medical image segmentation.
+      source: Figure 1
     zh:
-      alt: TopoMamba-3D 医学图像分割架构，包含两种互补扫描分支与门控融合。
-      summary: 利用拓扑感知扫描和门控融合对异构医学图像进行分割。
-      source: 论文图 2
+      alt: TopoMamba 的研究动机与方法概览，展示三维 CT、内镜和皮肤镜图像中的扫描难点，以及交叉扫描与拓扑感知扫描的融合方式。
+      summary: TopoMamba 使用基于希尔伯特–施密特独立性准则（HSIC）的门控机制，融合交叉扫描与拓扑感知扫描，用于异构医学图像分割。
+      source: 论文图 1
   - name: HBFormer
     venue: IEEE BIBM 2025
     image: /images/research/paper-hbformer.webp
