@@ -1,0 +1,160 @@
+en:
+  name: Fuchen Zheng
+  kicker: Ph.D. Candidate in Computer Science · University of Macau
+  intro: I work on medical image analysis and computer vision, with a focus on label-efficient segmentation, image restoration, and test-time adaptation.
+  postdoc: Seeking funded postdoctoral positions
+  start: July–September 2027
+  email: Email me
+  research: Research
+  publications: Selected publications
+  publications_nav: Publications
+  education: Education
+  home: Academic homepage
+  skip: Skip to content
+  first_author: First author
+  coauthor: Co-author
+  all_papers: All publications
+  scholar: Google Scholar
+  github: GitHub
+  linkedin: LinkedIn
+  orcid: ORCID
+  code: Code
+  project_title: Liver tumor needle trajectory planning
+  project_meta: Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences
+  project_support: Guangdong Key-Area Research and Development Program, Work Package 4 · Patent application filed May 20, 2026
+  project_intro: I developed a CT-based research prototype for planning and comparing candidate needle trajectories from the skin surface to a liver tumor target.
+  project_points:
+    - Screen candidate trajectories against annotated structures at risk.
+    - Compare insertion angle, path length, and clearance.
+    - Review alternatives in axial, coronal, sagittal, and 3D views.
+  prototype: Software prototype
+  architecture: System architecture
+  prototype_caption: Multiplanar views and 3D reconstruction show candidate needle trajectories.
+  architecture_caption: MAPO-HCR workflow from CT and anatomical segmentation inputs to candidate trajectories, visualization, and evaluation.
+  prototype_alt: Research software interface showing candidate liver tumor needle trajectories over axial, coronal, sagittal, and 3D views.
+  architecture_alt: MAPO-HCR system diagram showing anatomical inputs, spatial indexing and sampling, multiobjective optimization, and candidate trajectories.
+  image_link: Open full-size image
+  portrait_alt: Portrait of Fuchen Zheng
+  mentor: Supervised by Prof. Chi-Man Pun and co-supervised by Prof. Shoujun Zhou.
+  portfolio: Portfolio archive
+
+zh:
+  name: 郑福琛
+  kicker: 澳门大学计算机科学博士候选人
+  intro: 我研究医学图像分析与计算机视觉，主要关注少标注医学图像分割、图像复原和测试时适应。
+  postdoc: 正在寻找带经费的博士后岗位
+  start: 可于 2027 年 7–9 月入职
+  email: 邮箱
+  research: 研究项目
+  publications: 代表论文
+  publications_nav: 论文
+  education: 教育经历
+  home: 学术主页
+  skip: 跳转到正文
+  first_author: 第一作者
+  coauthor: 合作作者
+  all_papers: 全部论文
+  scholar: Google Scholar
+  github: GitHub
+  linkedin: LinkedIn
+  orcid: ORCID
+  code: 代码
+  project_title: 肝肿瘤穿刺路径规划
+  project_meta: 中国科学院深圳先进技术研究院
+  project_support: 广东省重点领域研发计划课题四 · 发明专利申请于 2026 年 5 月 20 日提交
+  project_intro: 我开发了一套基于 CT 的研究原型，用于规划并比较从皮肤入针点到肝肿瘤靶点的候选针道。
+  project_points:
+    - 筛除与已标注风险结构相交的候选路径。
+    - 比较不同针道的进针角度、路径长度与避让距离。
+    - 可在轴状、冠状、矢状切面及三维视图中复核候选路径。
+  prototype: 软件原型
+  architecture: 系统架构
+  prototype_caption: 候选针道在多切面和三维重建视图中的显示效果。
+  architecture_caption: MAPO-HCR 从 CT 和解剖结构分割输入到候选针道、可视化与评估的工作流程。
+  prototype_alt: 肝肿瘤穿刺路径规划软件界面，包含标示候选针道的轴状、冠状、矢状切面和三维视图。
+  architecture_alt: MAPO-HCR 系统流程图，包含解剖数据输入、空间索引和采样、多目标优化、候选针道输出。
+  image_link: 查看原图
+  portrait_alt: 郑福琛的肖像
+  mentor: 导师为 Chi-Man Pun 教授，联合导师为 Shoujun Zhou 教授。
+  portfolio: 作品归档
+
+papers:
+  - year: 2026
+    title: "TopoMamba: Topology-Aware Scanning and Fusion for Segmenting Heterogeneous Medical Visual Media"
+    zh: "TopoMamba：面向异构医学视觉数据分割的拓扑感知扫描与融合"
+    venue: ACM Multimedia
+    role: first
+    doi: https://doi.org/10.1145/3767308.3835246
+    code: https://github.com/lzeeorno/TopoMamba
+  - year: 2026
+    title: "Seeing Text Clearly in the Dark: Unifying Localization and Enhancement via Deep Morphological Synergy"
+    zh: "在暗光下看清文字：基于深度形态学协同的定位与增强"
+    venue: IEEE TPAMI (Early Access)
+    role: coauthor
+    doi: https://doi.org/10.1109/TPAMI.2026.3753279
+  - year: 2026
+    title: Adaptive Morph-Patch Transformer for Aortic Vessel Segmentation
+    zh: 用于主动脉血管分割的自适应形态图块 Transformer
+    venue: AAAI
+    role: coauthor
+    doi: https://doi.org/10.1609/aaai.v40i15.38301
+  - year: 2025
+    title: "HBFormer: A Hybrid-Bridge Transformer for Microtumor and Miniature Organ Segmentation"
+    zh: "HBFormer：面向微小肿瘤与小型器官分割的混合桥接 Transformer"
+    venue: IEEE BIBM
+    role: first
+    doi: https://doi.org/10.1109/BIBM66473.2025.11357226
+    code: https://github.com/lzeeorno/HBFormer-AFFSegNet
+  - year: 2025
+    title: "MPCM-RRG: Multi-modal Prompt Collaboration Mechanism for Radiology Report Generation"
+    zh: "MPCM-RRG：用于放射学报告生成的多模态提示协作机制"
+    venue: Journal of Biomedical Informatics
+    role: coauthor
+    doi: https://doi.org/10.1016/j.jbi.2025.104912
+  - year: 2025
+    title: Adaptive Skeleton Prompt Tuning for Cross-Dataset 3D Human Pose Estimation
+    zh: 面向跨数据集三维人体姿态估计的自适应骨架提示调优
+    venue: IEEE ICASSP
+    role: coauthor
+    doi: https://doi.org/10.1109/ICASSP49660.2025.10890436
+  - year: 2024
+    title: "SMAFormer: Synergistic Multi-Attention Transformer for Medical Image Segmentation"
+    zh: "SMAFormer：面向医学图像分割的协同多注意力 Transformer"
+    venue: IEEE BIBM
+    role: first
+    doi: https://doi.org/10.1109/BIBM62325.2024.10822736
+    code: https://github.com/lzeeorno/SMAFormer
+
+education:
+  - en:
+      school: University of Macau
+      degree: Ph.D. in Computer Science
+      period: Sep 2023 – Jun 2027 (expected)
+    zh:
+      school: 澳门大学
+      degree: 计算机科学博士
+      period: 2023 年 9 月至 2027 年 6 月（预计）
+  - en:
+      school: The Hong Kong Polytechnic University
+      degree: M.Sc. in Data Science and Analytics
+      period: Sep 2021 – Jun 2023
+    zh:
+      school: 香港理工大学
+      degree: 数据科学及分析理学硕士
+      period: 2021 年 9 月至 2023 年 6 月
+  - en:
+      school: University of Alberta
+      degree: B.Sc. in Computing Science and Applied Mathematics (double major)
+      period: Sep 2016 – Dec 2020
+    zh:
+      school: 阿尔伯塔大学
+      degree: 理学学士，计算科学与应用数学双专业
+      period: 2016 年 9 月至 2020 年 12 月
+  - en:
+      school: University of Toronto
+      degree: Undergraduate studies in Applied Physics (transferred)
+      period: 2015 – 2016
+    zh:
+      school: 多伦多大学
+      degree: 应用物理本科阶段学习（后转学）
+      period: 2015 年至 2016 年

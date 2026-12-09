@@ -8,10 +8,10 @@
 
 # Basic Site Settings
 locale                   : "zh-CN"
-title                    : "FuChen ZHENG / Personal Homepage"
+title                    : "Fuchen Zheng / Personal Homepage"
 title_separator          : "-"
-name                     : &name "FuChen ZHENG"
-description              : &description "personal description"
+name                     : &name "Fuchen Zheng"
+description              : &description "Fuchen Zheng, PhD candidate in Computer Science at the University of Macau."
 url                      : 'https://lzeeorno.github.io' # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "lzeeorno/lzeeorno.github.io"
@@ -22,13 +22,13 @@ repository               : "lzeeorno/lzeeorno.github.io"
 author:
   # Biographic information
   avatar           : "WechatIMG815.jpeg"
-  name             : "FuChen ZHENG"
+  name             : "Fuchen Zheng"
   pronouns         : # example: "she/her"  
-  bio              : "The pessimist is always right, while the optimist keeps moving forward."
+  bio              : "PhD candidate in Computer Science at the University of Macau."
   location         : "zh-CN"
-  employer         : "University Of Macau"
+  employer         : "University of Macau"
   uri              : # URL
-  email            : "lzeeorno@ieee.org" 
+  email            : "yc37950@um.edu.mo"
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
@@ -57,7 +57,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "zhengfuchen"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
