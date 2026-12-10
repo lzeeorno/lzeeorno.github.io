@@ -1,7 +1,7 @@
 en:
   name: Fuchen Zheng
   kicker: Ph.D. Candidate in Computer Science · University of Macau
-  intro: My research spans label-efficient medical image segmentation, image restoration, and text recognition. I study bilevel optimization, transfer learning, and test-time adaptation. I also explore medical AI agents.
+  intro: My research spans medical image analysis, including label-efficient segmentation, landmark and anomaly detection, and radiotherapy dose prediction. I also work on image restoration, text recognition, and multimodal learning for radiology report generation. I study bilevel optimization, transfer learning, continual learning, and test-time adaptation, and explore medical AI agents and self-evolving agents for scientific research.
   postdoc: Seeking funded postdoctoral positions
   start: July–September 2027
   email: Email me
@@ -41,7 +41,7 @@ en:
 zh:
   name: 郑福琛
   kicker: 澳门大学计算机科学博士候选人
-  intro: 我的研究涵盖少标注医学图像分割、图像复原和文字识别。我关注双层优化、迁移学习与测试时适应，也在探索医学智能体。
+  intro: 我的研究涵盖医学图像分析，包括少标注分割、解剖标志点检测、异常检测和放疗剂量预测。我也研究图像复原、文字识别和面向放射学报告生成的多模态学习。我关注双层优化、迁移学习、持续学习和测试时适应，也在探索医学智能体与面向科研的自演化智能体。
   postdoc: 正在寻找带经费的博士后岗位
   start: 可于 2027 年 7–9 月入职
   email: 邮箱
