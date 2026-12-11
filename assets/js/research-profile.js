@@ -28,7 +28,7 @@ if (demoVideos.length && "IntersectionObserver" in window) {
         preloadObserver.unobserve(video);
       }
     });
-  }, { rootMargin: "320px 0px" });
+  }, { rootMargin: "600px 0px" });
 
   const visibleFraction = 0.25;
   const playbackObserver = new IntersectionObserver((entries) => {

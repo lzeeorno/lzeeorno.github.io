@@ -31,8 +31,10 @@ en:
   architecture: System architecture
   prototype_caption: Multiplanar views and 3D reconstruction show candidate needle trajectories.
   architecture_caption: MAPO-HCR workflow from CT and anatomical segmentation inputs to candidate trajectories, visualization, and evaluation.
+  project_demos_title: Path planning demos
   operation_demo_caption: Software operation demo
-  volume_collision_demo_caption: Volumetric collision checking in Pareto-optimal multi-path planning
+  volume_collision_demo_caption: Volumetric collision checking
+  volume_collision_demo_context: Pareto-optimal multi-path planning
   prototype_alt: Research software interface showing candidate liver tumor needle trajectories over axial, coronal, sagittal, and 3D views.
   architecture_alt: MAPO-HCR system diagram showing anatomical inputs, spatial indexing and sampling, multiobjective optimization, and candidate trajectories.
   image_link: Open full-size image
@@ -73,8 +75,10 @@ zh:
   architecture: 系统架构
   prototype_caption: 候选针道在多切面和三维重建视图中的显示效果。
   architecture_caption: MAPO-HCR 从 CT 和解剖结构分割输入到候选针道、可视化与评估的工作流程。
+  project_demos_title: 路径规划演示
   operation_demo_caption: 软件操作演示
-  volume_collision_demo_caption: 帕累托最优多路径规划算法的体积碰撞计算可视化
+  volume_collision_demo_caption: 体积碰撞计算可视化
+  volume_collision_demo_context: 帕累托最优多路径规划算法
   prototype_alt: 肝肿瘤穿刺路径规划软件界面，包含标示候选针道的轴状、冠状、矢状切面和三维视图。
   architecture_alt: MAPO-HCR 系统流程图，包含解剖数据输入、空间索引和采样、多目标优化、候选针道输出。
   image_link: 查看原图
