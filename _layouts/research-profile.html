@@ -97,6 +97,24 @@
             </figure>
           </div>
         </div>
+        {% if language == 'zh' %}
+          <div class="project-demos">
+            <figure>
+              <video controls muted playsinline preload="none" width="1440" height="900"
+                aria-labelledby="operation-demo-caption" poster="{{ '/images/research/mapo-hcr-operation.webp' | relative_url }}">
+                <source src="{{ '/images/research/mapo-hcr-operation.mp4' | relative_url }}" type="video/mp4">
+              </video>
+              <figcaption id="operation-demo-caption">软件操作演示</figcaption>
+            </figure>
+            <figure>
+              <video controls muted playsinline preload="none" width="1440" height="900"
+                aria-labelledby="volume-collision-demo-caption" poster="{{ '/images/research/mapo-hcr-volume-collision.webp' | relative_url }}">
+                <source src="{{ '/images/research/mapo-hcr-volume-collision.mp4' | relative_url }}" type="video/mp4">
+              </video>
+              <figcaption id="volume-collision-demo-caption">帕累托最优多路径规划算法的体积碰撞计算可视化</figcaption>
+            </figure>
+          </div>
+        {% endif %}
         {% include research-figures.html %}
         {% include research-experience.html %}
       </section>

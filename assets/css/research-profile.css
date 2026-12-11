@@ -256,7 +256,14 @@ a:hover { color: var(--rust-dark); }
 }
 .figure-panel { min-width: 0; }
 .figure-panel:not([hidden]) + .figure-panel { margin-top: 1.25rem; }
-.figure-panel img, .project-media > figure img {
+.project-demos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gutter);
+  margin-top: clamp(1.5rem, 3.5vw, 3rem);
+}
+.project-demos video { display: block; }
+.figure-panel img, .project-media > figure img, .project-demos video {
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 10;
@@ -265,7 +272,7 @@ a:hover { color: var(--rust-dark); }
   border-radius: 4px;
   background: #eeebe6;
 }
-.figure-panel figcaption, .project-media > figure figcaption {
+.figure-panel figcaption, .project-media > figure figcaption, .project-demos figcaption {
   padding-top: .62rem;
   color: var(--muted);
   text-align: center;
@@ -331,7 +338,7 @@ a:hover { color: var(--rust-dark); }
 
 .footer-inner nav { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
 
-html[lang^="zh"] :is(.hero-title, .section-title, .portrait figcaption, .figure-panel figcaption) { font-style: normal; letter-spacing: normal; }
+html[lang^="zh"] :is(.hero-title, .section-title, .portrait figcaption, .figure-panel figcaption, .project-demos figcaption) { font-style: normal; letter-spacing: normal; }
 html[lang^="zh"] .hero-title { font-size: clamp(3.7rem, 7.3vw, 6.15rem); }
 html[lang^="zh"] .hero-intro { font-size: clamp(1.06rem, 1.65vw, 1.35rem); line-height: 1.72; }
 html[lang^="zh"] .section-title { font-size: clamp(2rem, 4.5vw, 3.4rem); }
@@ -354,7 +361,7 @@ html[lang^="zh"] .section-title { font-size: clamp(2rem, 4.5vw, 3.4rem); }
   .hero-intro { font-size: 1.1rem; }
   .hero-links { gap: .6rem .9rem; }
   .portrait { width: min(100%, 21rem); }
-  .project-grid { grid-template-columns: minmax(0, 1fr); gap: 1.3rem; }
+  .project-grid, .project-demos { grid-template-columns: minmax(0, 1fr); gap: 1.3rem; }
   .publication-row { grid-template-columns: 3.1rem minmax(0, 1fr); gap: .22rem .55rem; }
   .publication-year { font-size: .97rem; }
   .publication-links { grid-column: 2; justify-content: flex-start; }
