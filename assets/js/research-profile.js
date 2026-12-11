@@ -19,6 +19,22 @@ document.querySelectorAll("[data-figure-tabs]").forEach((gallery) => {
   });
 });
 
+const demoVideos = document.querySelectorAll(".project-demos video");
+if (demoVideos.length && "IntersectionObserver" in window) {
+  const visibleFraction = 0.25;
+  const demoObserver = new IntersectionObserver((entries) => {
+    entries.forEach(({ target: video, intersectionRatio }) => {
+      if (intersectionRatio >= visibleFraction) {
+        // Keep native controls available when the browser blocks autoplay.
+        video.play().catch(() => {});
+      } else if (!video.paused) {
+        video.pause();
+      }
+    });
+  }, { threshold: visibleFraction });
+  demoVideos.forEach((video) => demoObserver.observe(video));
+}
+
 document.querySelectorAll("[data-publications]").forEach((section) => {
   const controls = section.querySelector("[data-publication-controls]");
   const filters = [...controls.querySelectorAll("[data-publication-filter]")];
